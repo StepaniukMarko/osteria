@@ -2,95 +2,472 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Osteria Uno — Італійський ресторан</title>
-    <meta name="description" content="Osteria Uno — преміальний італійський ресторан. Авторська кухня, домашня паста, вина з Італії.">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>🍝</text></svg>">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Osteria Uno — Emotional Dining Experience</title>
+    <meta name="description" content="Osteria Uno — ресторан авторської італійської кухні. Не просто вечеря — емоція вечора, яку хочеться пережити знову.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>🍷</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
-<header class="hdr" id="hdr">
-    <nav class="nav"><a href="#" class="logo">Osteria <span>Uno</span></a><div class="nav-lnk"><a href="#menu">Меню</a><a href="#about">Про нас</a><a href="#gallery">Галерея</a><a href="#reserve">Бронювання</a></div><a href="#reserve" class="nav-btn">Забронювати</a><button class="burger" id="burger" aria-label="Меню"><span></span><span></span></button></nav>
+
+<header class="header" id="header">
+    <nav class="nav">
+        <a href="#" class="nav__logo">Osteria <span>Uno</span></a>
+        <div class="nav__links">
+            <a href="#signature">Signature</a>
+            <a href="#evening">Evening</a>
+            <a href="#chef">Chef</a>
+            <a href="#wine">Wine</a>
+            <a href="#reserve">Reserve</a>
+        </div>
+        <a href="#reserve" class="nav__cta">Забронювати вечір</a>
+        <button class="nav__burger" id="burger" aria-label="Menu">
+            <span></span><span></span>
+        </button>
+    </nav>
 </header>
-<div class="mob" id="mob"><a href="#menu" onclick="closeM()">Меню</a><a href="#about" onclick="closeM()">Про нас</a><a href="#gallery" onclick="closeM()">Галерея</a><a href="#reserve" onclick="closeM()">Бронювання</a></div>
 
+<div class="mobile-menu" id="mobile-menu">
+    <a href="#signature" onclick="closeMenu()">Signature</a>
+    <a href="#evening" onclick="closeMenu()">Evening</a>
+    <a href="#chef" onclick="closeMenu()">Chef</a>
+    <a href="#wine" onclick="closeMenu()">Wine</a>
+    <a href="#reserve" onclick="closeMenu()">Reserve</a>
+</div>
+
+<!-- ===== HERO ===== -->
 <section class="hero">
-    <div class="hero-bg"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=85" alt="Osteria Uno"></div>
-    <div class="hero-ov"></div>
-    <div class="hero-in" data-reveal>
-        <span class="hero-tag">Ristorante Italiano</span>
-        <h1>Справжня Італія<br>у серці міста</h1>
-        <p>Авторська кухня, домашня паста, вина з кращих виноробень Тоскани та Венето.</p>
-        <a href="#reserve" class="btn btn-gold">Забронювати столик</a>
+    <div class="hero__bg">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=85" alt="Evening atmosphere at Osteria Uno" class="hero__bg-img">
+        <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content" data-reveal>
+        <span class="hero__tagline">Italian Fine Dining · Kyiv</span>
+        <h1 class="hero__title">Вечір,<br>який<br><em>запам'ятається</em></h1>
+        <a href="#reserve" class="hero__cta">Забронювати столик</a>
+    </div>
+    <div class="hero__scroll">
+        <div class="hero__scroll-line"></div>
     </div>
 </section>
 
-<section class="sec" id="menu">
-    <div class="sec-hd" data-reveal><span class="tag">Меню</span><h2>Наші страви</h2></div>
-    <div class="menu-grid" data-reveal>
-        <div class="dish"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500&q=80" alt="Паста" loading="lazy"><div class="dish-info"><h3>Тальятелле з трюфелем</h3><span>580 ₴</span></div></div>
-        <div class="dish"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=80" alt="Піца" loading="lazy"><div class="dish-info"><h3>Піца Маргарита</h3><span>320 ₴</span></div></div>
-        <div class="dish"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&q=80" alt="Стейк" loading="lazy"><div class="dish-info"><h3>Фіоретіна 500г</h3><span>1 200 ₴</span></div></div>
-        <div class="dish"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500&q=80" alt="Десерт" loading="lazy"><div class="dish-info"><h3>Тірамісу класичний</h3><span>220 ₴</span></div></div>
+<!-- ===== SIGNATURE DISHES ===== -->
+<section class="section" id="signature">
+    <div class="section__header" data-reveal>
+        <span class="section__tag">Signature Experience</span>
+        <h2 class="section__title">Страви, які<br>розповідають історії</h2>
     </div>
-</section>
-
-<section class="sec sec-dark" id="about">
-    <div class="about-grid" data-reveal>
-        <div class="about-img"><img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=700&q=80" alt="Шеф-кухар" loading="lazy"></div>
-        <div class="about-text">
-            <span class="tag tag--light">Про нас</span>
-            <h2>Традиції Італії,<br>смак Вінниці</h2>
-            <p>Osteria Uno — це місце, де кожна страва готується з любов'ю та повагою до італійських традицій. Наш шеф-кухар стажувався в Болоньї та Неаполі, привізши не рецепти, а філософію їжі.</p>
-            <p>Ми імпортуємо борошно, сири та оливкову олію напряму з Італії. Паста — виключно ручної роботи, щодня.</p>
+    <div class="signature" data-reveal>
+        <div class="signature__tabs" id="sig-tabs">
+            <button class="sig-tab active" data-dish="0">Ossobuco</button>
+            <button class="sig-tab" data-dish="1">Truffle Risotto</button>
+            <button class="sig-tab" data-dish="2">Branzino</button>
+            <button class="sig-tab" data-dish="3">Tiramisu Classico</button>
+        </div>
+        <div class="signature__display">
+            <div class="signature__image">
+                <img id="sig-img" src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80" alt="Ossobuco">
+            </div>
+            <div class="signature__info">
+                <h3 id="sig-name">Ossobuco alla Milanese</h3>
+                <p class="signature__story" id="sig-story">Телятина, тушкована 4 години з вином Barolo, овочами та грімолатою. Рецепт 1891 року з Мілана, адаптований нашим шефом. Кожна порція — подорож у Ломбардію.</p>
+                <div class="signature__meta">
+                    <div class="signature__wine" id="sig-wine">
+                        <span class="signature__wine-label">Wine pairing</span>
+                        <span class="signature__wine-name">Barolo Riserva 2018</span>
+                    </div>
+                    <div class="signature__taste" id="sig-taste">
+                        <span class="signature__taste-label">Flavour</span>
+                        <span class="signature__taste-desc">Ніжність, глибина, тепле післясмакування</span>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 </section>
 
-<section class="sec" id="gallery">
-    <div class="sec-hd" data-reveal><span class="tag">Атмосфера</span><h2>Галерея</h2></div>
-    <div class="gal" data-reveal>
-        <div class="g-i g-i--tall"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80" alt="Інтер'єр" loading="lazy"></div>
-        <div class="g-i"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=500&q=80" alt="Страви" loading="lazy"></div>
-        <div class="g-i"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500&q=80" alt="Вечеря" loading="lazy"></div>
-        <div class="g-i g-i--tall"><img src="https://images.unsplash.com/photo-1550966871-3ed3cdb51f3a?w=600&q=80" alt="Вино" loading="lazy"></div>
-        <div class="g-i"><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=500&q=80" alt="Компанія" loading="lazy"></div>
-        <div class="g-i"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=500&q=80" alt="Паста" loading="lazy"></div>
+<!-- ===== EVENING JOURNEY ===== -->
+<section class="section section--dark" id="evening">
+    <div class="section__header" data-reveal>
+        <span class="section__tag section__tag--gold">Ваш вечір</span>
+        <h2 class="section__title">Evening Journey</h2>
+        <p class="section__sub">Кожен вечір — це подорож</p>
+    </div>
+    <div class="journey" data-reveal>
+        <div class="journey__step">
+            <span class="journey__num">I</span>
+            <div class="journey__icon">🚪</div>
+            <h3>Прихід</h3>
+            <p>Вітання, гардероб, супровід до вашого столика</p>
+        </div>
+        <div class="journey__step">
+            <span class="journey__num">II</span>
+            <div class="journey__icon">🥂</div>
+            <h3>Аперитив</h3>
+            <p>Prosecco або Negroni — почніть вечір з правильного настрою</p>
+        </div>
+        <div class="journey__step">
+            <span class="journey__num">III</span>
+            <div class="journey__icon">🍝</div>
+            <h3>Основна страва</h3>
+            <p>Signature dish від шефа з ідеальним wine pairing</p>
+        </div>
+        <div class="journey__step">
+            <span class="journey__num">IV</span>
+            <div class="journey__icon">🍰</div>
+            <h3>Десерт</h3>
+            <p>Tiramisu Classico або Panna Cotta з сезонними ягодами</p>
+        </div>
+        <div class="journey__step">
+            <span class="journey__num">V</span>
+            <div class="journey__icon">☕</div>
+            <h3>Завершення</h3>
+            <p>Espresso, дижестив та відчуття ідеального вечора</p>
+        </div>
     </div>
 </section>
 
-<section class="sec sec-dark" id="reserve">
-    <div class="sec-hd" data-reveal><span class="tag tag--light">Бронювання</span><h2 class="t-l">Забронювати столик</h2></div>
-    <div class="res-grid" data-reveal>
-        <form class="res-form" id="res-form">
-            <input type="text" placeholder="Ваше ім'я" required>
-            <input type="tel" placeholder="+380 __ ___ __ __" required>
-            <input type="date" required>
-            <select><option disabled selected>Кількість гостей</option><option>2 гості</option><option>3-4 гості</option><option>5-6 гостей</option><option>7+ гостей</option></select>
-            <button type="submit" class="btn btn-gold btn-full">Забронювати</button>
+<!-- ===== CHEF'S TABLE ===== -->
+<section class="section" id="chef">
+    <div class="chef" data-reveal>
+        <div class="chef__image">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=700&q=80" alt="Chef Marco" loading="lazy">
+        </div>
+        <div class="chef__content">
+            <span class="section__tag">Chef's Table</span>
+            <h2 class="section__title">Marco Bellini</h2>
+            <p class="chef__role">Executive Chef · 18 років досвіду</p>
+            <blockquote class="chef__quote">
+                "Кожна страва — це лист кохання до Італії. Я не готую їжу. Я створюю моменти, які люди забирають з собою назавжди."
+            </blockquote>
+            <div class="chef__philosophy">
+                <div class="chef__point">
+                    <span>01</span>
+                    <p>Тільки сезонні продукти від фермерів, яких ми знаємо особисто</p>
+                </div>
+                <div class="chef__point">
+                    <span>02</span>
+                    <p>Кожна страва — авторська інтерпретація класичного рецепту</p>
+                </div>
+                <div class="chef__point">
+                    <span>03</span>
+                    <p>Простота як вища форма мистецтва — максимум 5 інгредієнтів</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== ATMOSPHERE ===== -->
+<section class="section section--dark" id="atmosphere">
+    <div class="section__header" data-reveal>
+        <span class="section__tag section__tag--gold">Атмосфера</span>
+        <h2 class="section__title">Відчуй простір</h2>
+    </div>
+    <div class="atmosphere" data-reveal>
+        <div class="atm__item atm__item--large">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=80" alt="Restaurant interior" loading="lazy">
+            <div class="atm__overlay"><span>Головний зал · 40 місць</span></div>
+        </div>
+        <div class="atm__item">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Open kitchen" loading="lazy">
+            <div class="atm__overlay"><span>Відкрита кухня</span></div>
+        </div>
+        <div class="atm__item">
+            <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=600&q=80" alt="Candlelight" loading="lazy">
+            <div class="atm__overlay"><span>Вечірнє світло</span></div>
+        </div>
+        <div class="atm__item">
+            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80" alt="Wine cellar" loading="lazy">
+            <div class="atm__overlay"><span>Винний погріб · 200+ позицій</span></div>
+        </div>
+        <div class="atm__item">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Private dining" loading="lazy">
+            <div class="atm__overlay"><span>Приватна кімната</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== WINE PAIRING ===== -->
+<section class="section" id="wine">
+    <div class="section__header" data-reveal>
+        <span class="section__tag">Wine Pairing</span>
+        <h2 class="section__title">Ідеальна пара</h2>
+        <p class="section__sub">Оберіть страву — ми підберемо вино</p>
+    </div>
+    <div class="wine-pairing" data-reveal>
+        <div class="wine__dishes" id="wine-dishes">
+            <button class="wine__dish active" data-wine="0">Pasta Carbonara</button>
+            <button class="wine__dish" data-wine="1">Ossobuco</button>
+            <button class="wine__dish" data-wine="2">Branzino</button>
+            <button class="wine__dish" data-wine="3">Bistecca</button>
+            <button class="wine__dish" data-wine="4">Tiramisu</button>
+        </div>
+        <div class="wine__result" id="wine-result">
+            <div class="wine__bottle">
+                <div class="wine__bottle-visual">🍷</div>
+            </div>
+            <div class="wine__info">
+                <span class="wine__type" id="wine-type">Біле сухе</span>
+                <h3 id="wine-name">Gavi di Gavi 2021</h3>
+                <p id="wine-desc">Елегантне біле з П'ємонту. Мінеральність, цитрусові ноти та свіжість ідеально підкреслюють вершковий соус карбонари.</p>
+                <div class="wine__details">
+                    <span id="wine-region">П'ємонт, Італія</span>
+                    <span id="wine-grape">Cortese 100%</span>
+                    <span id="wine-temp">8–10°C</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== STATS ===== -->
+<section class="stats-section">
+    <div class="stats" data-reveal>
+        <div class="stat">
+            <span class="stat__value" data-count="12">0</span><span class="stat__suffix"> років</span>
+            <span class="stat__label">створюємо вечори</span>
+        </div>
+        <div class="stat">
+            <span class="stat__value" data-count="50000">0</span><span class="stat__suffix">+</span>
+            <span class="stat__label">задоволених гостей</span>
+        </div>
+        <div class="stat">
+            <span class="stat__value" data-count="49">0</span><span class="stat__suffix">/5</span>
+            <span class="stat__label">рейтинг Google</span>
+        </div>
+        <div class="stat">
+            <span class="stat__value" data-count="120">0</span><span class="stat__suffix">+</span>
+            <span class="stat__label">авторських страв</span>
+        </div>
+    </div>
+</section>
+
+<!-- ===== RESERVATION ===== -->
+<section class="section section--dark" id="reserve">
+    <div class="section__header" data-reveal>
+        <span class="section__tag section__tag--gold">Бронювання</span>
+        <h2 class="section__title">Забронюйте<br>ваш вечір</h2>
+        <p class="section__sub">Кожен столик — це обіцянка незабутніх моментів</p>
+    </div>
+    <div class="reservation" data-reveal>
+        <form class="reservation__form" id="res-form" novalidate>
+            <div class="res-row">
+                <div class="form-group">
+                    <input type="text" name="name" placeholder=" " required id="rf-name" autocomplete="name">
+                    <label for="rf-name">Ваше ім'я</label>
+                </div>
+                <div class="form-group">
+                    <input type="tel" name="phone" placeholder=" " required id="rf-phone" autocomplete="tel">
+                    <label for="rf-phone">Телефон</label>
+                </div>
+            </div>
+            <div class="res-row">
+                <div class="form-group">
+                    <input type="date" name="date" required id="rf-date">
+                    <label for="rf-date" class="label--up">Дата</label>
+                </div>
+                <div class="form-group">
+                    <select name="time" required id="rf-time">
+                        <option value="" disabled selected></option>
+                        <option>18:00</option>
+                        <option>18:30</option>
+                        <option>19:00</option>
+                        <option>19:30</option>
+                        <option>20:00</option>
+                        <option>20:30</option>
+                        <option>21:00</option>
+                        <option>21:30</option>
+                    </select>
+                    <label for="rf-time">Час</label>
+                </div>
+            </div>
+            <div class="res-row">
+                <div class="form-group">
+                    <select name="guests" required id="rf-guests">
+                        <option value="" disabled selected></option>
+                        <option>2 гості</option>
+                        <option>3 гості</option>
+                        <option>4 гості</option>
+                        <option>5–6 гостей</option>
+                        <option>7–10 гостей</option>
+                        <option>Приватна кімната</option>
+                    </select>
+                    <label for="rf-guests">Кількість гостей</label>
+                </div>
+                <div class="form-group">
+                    <select name="occasion" id="rf-occasion">
+                        <option value="" disabled selected></option>
+                        <option>Романтичний вечір</option>
+                        <option>День народження</option>
+                        <option>Ділова вечеря</option>
+                        <option>Річниця</option>
+                        <option>Просто гарний вечір</option>
+                    </select>
+                    <label for="rf-occasion">Привід (необов'язково)</label>
+                </div>
+            </div>
+            <button type="submit" class="btn btn--accent btn--full" id="rf-btn">
+                <span class="btn__text">Забронювати столик</span>
+                <span class="btn__loader" style="display:none;">⟳</span>
+            </button>
+            <div class="reservation__success" id="rf-success" style="display:none;">
+                <span>🍷</span> Ваш столик заброньований. Чекаємо на вас!
+            </div>
         </form>
-        <div class="res-info">
-            <div class="ri"><span class="ri-l">Адреса</span><span>вул. Архітектора Артинова, 12</span></div>
-            <div class="ri"><span class="ri-l">Телефон</span><a href="tel:+380441234567">+38 (044) 123-45-67</a></div>
-            <div class="ri"><span class="ri-l">Графік</span><span>Щодня: 12:00 – 23:00</span></div>
-            <div class="ri"><span class="ri-l">Instagram</span><a href="#">@osteriauno</a></div>
+        <div class="reservation__aside">
+            <div class="reservation__detail">
+                <span class="reservation__label">Адреса</span>
+                <span>вул. Городецького, 12, Київ</span>
+            </div>
+            <div class="reservation__detail">
+                <span class="reservation__label">Телефон</span>
+                <a href="tel:+380441234567">+38 (044) 123-45-67</a>
+            </div>
+            <div class="reservation__detail">
+                <span class="reservation__label">Графік</span>
+                <span>Вт–Нд: 18:00 – 23:00</span>
+            </div>
+            <div class="reservation__detail">
+                <span class="reservation__label">Dress code</span>
+                <span>Smart casual</span>
+            </div>
+            <div class="reservation__note">
+                <p>Для компаній від 7 гостей та приватних подій зв'яжіться з нами заздалегідь.</p>
+            </div>
         </div>
     </div>
 </section>
 
-<footer class="ftr"><div class="ftr-in"><a href="#" class="logo">Osteria <span>Uno</span></a><p>© 2026 Osteria Uno. Демо.</p><p class="fc"><a href="https://t.me/MarkoStepaniuk">MarkLabs Agency</a></p></div></footer>
+<footer class="footer">
+    <div class="footer__inner">
+        <a href="#" class="footer__logo">Osteria <span>Uno</span></a>
+        <p class="footer__copy">© 2026 Osteria Uno. Emotional Dining Experience.</p>
+        <p class="footer__credit">Розробка: <a href="https://t.me/MarkoStepaniuk" target="_blank">MarkLabs Agency</a></p>
+    </div>
+</footer>
 
 <script>
-document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var t=document.querySelector(this.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'});}});});
-window.addEventListener('scroll',function(){document.getElementById('hdr').classList.toggle('scrolled',scrollY>50);});
-var burger=document.getElementById('burger'),mob=document.getElementById('mob');
-burger.onclick=function(){burger.classList.toggle('on');mob.classList.toggle('on');document.body.style.overflow=mob.classList.contains('on')?'hidden':'';};
-function closeM(){burger.classList.remove('on');mob.classList.remove('on');document.body.style.overflow='';}
-var obs=new IntersectionObserver(function(e){e.forEach(function(el){if(el.isIntersecting)el.target.classList.add('vis');});},{threshold:0.08});
-document.querySelectorAll('[data-reveal]').forEach(function(el){obs.observe(el);});
-document.getElementById('res-form').onsubmit=function(e){e.preventDefault();this.querySelector('button').textContent='✓ Столик заброньовано!';this.querySelector('button').disabled=true;};
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+        var t=document.querySelector(this.getAttribute('href'));
+        if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+    });
+});
+
+// Header
+window.addEventListener('scroll',function(){
+    document.getElementById('header').classList.toggle('header--scrolled',scrollY>80);
+});
+
+// Mobile menu
+var burger=document.getElementById('burger'),mob=document.getElementById('mobile-menu');
+burger.onclick=function(){burger.classList.toggle('active');mob.classList.toggle('active');document.body.style.overflow=mob.classList.contains('active')?'hidden':'';};
+function closeMenu(){burger.classList.remove('active');mob.classList.remove('active');document.body.style.overflow='';}
+
+// Reveal
+var revealObs=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('revealed');});
+},{threshold:0.1,rootMargin:'0px 0px -50px 0px'});
+document.querySelectorAll('[data-reveal]').forEach(function(el){revealObs.observe(el);});
+
+// Signature Dishes
+var dishes=[
+    {name:'Ossobuco alla Milanese',story:'Телятина, тушкована 4 години з вином Barolo, овочами та грімолатою. Рецепт 1891 року з Мілана, адаптований нашим шефом. Кожна порція — подорож у Ломбардію.',wine:'Barolo Riserva 2018',taste:'Ніжність, глибина, тепле післясмакування',img:'https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80'},
+    {name:'Truffle Risotto',story:'Рис Carnaroli, повільно зварений у курячому бульйоні з додаванням чорного трюфелю з Умбрії. Кожне зернятко — ідеальне al dente. Завершальний штрих — трюфельна олія.',wine:'Barbaresco 2019',taste:'Земляний, кремовий, розкішний',img:'https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=800&q=80'},
+    {name:'Branzino al Forno',story:'Сібас із Середземного моря, запечений із травами, лимоном та оливковою олією extra virgin. Простота — його сила. Кожен укус — як вечеря на узбережжі Амальфі.',wine:'Vermentino di Sardegna 2022',taste:'Свіжість, море, легкість',img:'https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=800&q=80'},
+    {name:'Tiramisu Classico',story:'Не десерт — емоція. Маскарпоне з Ломбардії, еспресо подвійного обсмаження, савоярді ручної роботи. Рецепт шефа, який він зберігає 18 років.',wine:'Moscato d\'Asti 2023',taste:'Кава, вершки, насолода',img:'https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800&q=80'}
+];
+document.querySelectorAll('.sig-tab').forEach(function(tab){
+    tab.addEventListener('click',function(){
+        document.querySelectorAll('.sig-tab').forEach(function(t){t.classList.remove('active');});
+        this.classList.add('active');
+        var d=dishes[this.getAttribute('data-dish')];
+        document.getElementById('sig-img').src=d.img;
+        document.getElementById('sig-name').textContent=d.name;
+        document.getElementById('sig-story').textContent=d.story;
+        document.getElementById('sig-wine').querySelector('.signature__wine-name').textContent=d.wine;
+        document.getElementById('sig-taste').querySelector('.signature__taste-desc').textContent=d.taste;
+    });
+});
+
+// Wine Pairing
+var wines=[
+    {type:'Біле сухе',name:'Gavi di Gavi 2021',desc:'Елегантне біле з П\'ємонту. Мінеральність, цитрусові ноти та свіжість ідеально підкреслюють вершковий соус карбонари.',region:'П\'ємонт, Італія',grape:'Cortese 100%',temp:'8–10°C'},
+    {type:'Червоне повнотіле',name:'Barolo Riserva 2018',desc:'Король італійських вин. Танінність та глибина доповнюють насиченість тушкованого м\'яса. Ідеальна гармонія.',region:'П\'ємонт, Італія',grape:'Nebbiolo 100%',temp:'16–18°C'},
+    {type:'Біле мінеральне',name:'Vermentino di Sardegna 2022',desc:'Морські ноти, свіжість цитрусових та мінеральність. Створене для риби — підкреслює, не перебиває.',region:'Сардинія, Італія',grape:'Vermentino 100%',temp:'8–10°C'},
+    {type:'Червоне структурне',name:'Brunello di Montalcino 2017',desc:'Потужне, елегантне, з довгим фінішем. Стейк потребує вина з характером — Brunello саме таке.',region:'Тоскана, Італія',grape:'Sangiovese 100%',temp:'16–18°C'},
+    {type:'Солодке ігристе',name:'Moscato d\'Asti 2023',desc:'Легка солодкість, персикові ноти та ніжна шипучість. Десерт і вино стають єдиним цілим.',region:'П\'ємонт, Італія',grape:'Moscato Bianco',temp:'6–8°C'}
+];
+document.querySelectorAll('.wine__dish').forEach(function(btn){
+    btn.addEventListener('click',function(){
+        document.querySelectorAll('.wine__dish').forEach(function(b){b.classList.remove('active');});
+        this.classList.add('active');
+        var w=wines[this.getAttribute('data-wine')];
+        document.getElementById('wine-type').textContent=w.type;
+        document.getElementById('wine-name').textContent=w.name;
+        document.getElementById('wine-desc').textContent=w.desc;
+        document.getElementById('wine-region').textContent=w.region;
+        document.getElementById('wine-grape').textContent=w.grape;
+        document.getElementById('wine-temp').textContent=w.temp;
+    });
+});
+
+// Counter animation
+var counterAnimated=new Set();
+function animateCounter(el){
+    if(counterAnimated.has(el))return;
+    counterAnimated.add(el);
+    var target=parseInt(el.getAttribute('data-count'));
+    var duration=2000;
+    var start=performance.now();
+    function tick(now){
+        var progress=Math.min((now-start)/duration,1);
+        var eased=1-Math.pow(1-progress,4);
+        var val=Math.floor(eased*target);
+        el.textContent=target>=1000?val.toLocaleString('uk-UA'):val;
+        if(progress<1)requestAnimationFrame(tick);
+        else el.textContent=target>=1000?target.toLocaleString('uk-UA'):target;
+    }
+    requestAnimationFrame(tick);
+}
+var counterObs=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting)animateCounter(e.target);});
+},{threshold:0.3});
+document.querySelectorAll('[data-count]').forEach(function(el){counterObs.observe(el);});
+
+// Reservation form
+document.getElementById('res-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var form=this,valid=true;
+    form.querySelectorAll('[required]').forEach(function(input){
+        var group=input.closest('.form-group');
+        if(!input.value.trim()){group.classList.add('error');valid=false;}
+        else{group.classList.remove('error');}
+    });
+    if(!valid)return;
+    var btn=document.getElementById('rf-btn');
+    btn.querySelector('.btn__text').style.display='none';
+    btn.querySelector('.btn__loader').style.display='inline';
+    btn.disabled=true;
+    setTimeout(function(){
+        form.style.display='none';
+        document.getElementById('rf-success').style.display='flex';
+    },1500);
+});
+document.querySelectorAll('.form-group input,.form-group select').forEach(function(el){
+    el.addEventListener('input',function(){this.closest('.form-group').classList.remove('error');});
+});
+
+// Parallax hero
+window.addEventListener('scroll',function(){
+    var img=document.querySelector('.hero__bg-img');
+    if(img&&scrollY<window.innerHeight)img.style.transform='translateY('+scrollY*0.2+'px) scale(1.08)';
+});
 </script>
 </body>
 </html>
