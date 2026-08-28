@@ -17,11 +17,11 @@
     <nav class="nav">
         <a href="#" class="nav__logo">Osteria <span>Uno</span></a>
         <div class="nav__links">
-            <a href="#signature">Signature</a>
-            <a href="#evening">Evening</a>
-            <a href="#chef">Chef</a>
-            <a href="#wine">Wine</a>
-            <a href="#reserve">Reserve</a>
+            <a href="#menu">Меню</a>
+            <a href="#chef">Шеф</a>
+            <a href="#atmosphere">Атмосфера</a>
+            <a href="#events">Події</a>
+            <a href="#reserve">Бронювання</a>
         </div>
         <a href="#reserve" class="nav__cta">Забронювати вечір</a>
         <button class="nav__burger" id="burger" aria-label="Menu">
@@ -31,11 +31,11 @@
 </header>
 
 <div class="mobile-menu" id="mobile-menu">
-    <a href="#signature" onclick="closeMenu()">Signature</a>
-    <a href="#evening" onclick="closeMenu()">Evening</a>
-    <a href="#chef" onclick="closeMenu()">Chef</a>
-    <a href="#wine" onclick="closeMenu()">Wine</a>
-    <a href="#reserve" onclick="closeMenu()">Reserve</a>
+    <a href="#menu" onclick="closeMenu()">Меню</a>
+    <a href="#chef" onclick="closeMenu()">Шеф</a>
+    <a href="#atmosphere" onclick="closeMenu()">Атмосфера</a>
+    <a href="#events" onclick="closeMenu()">Події</a>
+    <a href="#reserve" onclick="closeMenu()">Бронювання</a>
 </div>
 
 <!-- ===== HERO ===== -->
@@ -137,24 +137,24 @@
             <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=700&q=80" alt="Chef Marco" loading="lazy">
         </div>
         <div class="chef__content">
-            <span class="section__tag">Chef's Table</span>
-            <h2 class="section__title">Marco Bellini</h2>
-            <p class="chef__role">Executive Chef · 18 років досвіду</p>
+            <span class="section__tag">Шеф-кухар</span>
+            <h2 class="section__title">Марко Беллі́ні</h2>
+            <p class="chef__role">Шеф-кухар · 18 років на кухні</p>
             <blockquote class="chef__quote">
-                "Кожна страва — це лист кохання до Італії. Я не готую їжу. Я створюю моменти, які люди забирають з собою назавжди."
+                "Я навчався в Болоньї та працював у ресторанах Мілана й Флоренції. Наша кухня — це класична італійська основа з локальними українськими продуктами."
             </blockquote>
             <div class="chef__philosophy">
                 <div class="chef__point">
-                    <span>01</span>
-                    <p>Тільки сезонні продукти від фермерів, яких ми знаємо особисто</p>
+                    <span>Досвід</span>
+                    <p>10 років в Італії, 8 років в Україні. Спеціалізація — паста та ризотто ручної роботи.</p>
                 </div>
                 <div class="chef__point">
-                    <span>02</span>
-                    <p>Кожна страва — авторська інтерпретація класичного рецепту</p>
+                    <span>Підхід</span>
+                    <p>Сезонне меню, яке оновлюється 4 рази на рік. Продукти від локальних фермерів.</p>
                 </div>
                 <div class="chef__point">
-                    <span>03</span>
-                    <p>Простота як вища форма мистецтва — максимум 5 інгредієнтів</p>
+                    <span>Кухня</span>
+                    <p>Північна Італія: Емілія-Романья, Ломбардія, Тоскана. Паста готується щодня зранку.</p>
                 </div>
             </div>
         </div>
@@ -167,26 +167,71 @@
         <span class="section__tag section__tag--gold">Атмосфера</span>
         <h2 class="section__title">Відчуй простір</h2>
     </div>
-    <div class="atmosphere" data-reveal>
-        <div class="atm__item atm__item--large">
-            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=80" alt="Restaurant interior" loading="lazy">
-            <div class="atm__overlay"><span>Головний зал · 40 місць</span></div>
+    <div class="atm-editorial" data-reveal>
+        <div class="atm-tile atm-tile--tall"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Головний зал" loading="lazy"><span>Головний зал · 40 місць</span></div>
+        <div class="atm-tile"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Відкрита кухня" loading="lazy"><span>Відкрита кухня</span></div>
+        <div class="atm-tile"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=600&q=80" alt="Вечірнє світло" loading="lazy"><span>Вечірнє світло</span></div>
+        <div class="atm-tile"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80" alt="Винний погріб" loading="lazy"><span>Винний погріб · 200+ позицій</span></div>
+        <div class="atm-tile atm-tile--wide"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900&q=80" alt="Приватна кімната" loading="lazy"><span>Приватна кімната · до 12 осіб</span></div>
+        <div class="atm-tile"><img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?w=600&q=80" alt="Барна зона" loading="lazy"><span>Барна зона</span></div>
+        <div class="atm-tile"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600&q=80" alt="Сервірування" loading="lazy"><span>Сервірування</span></div>
+        <div class="atm-tile atm-tile--wide"><img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=900&q=80" alt="Тераса" loading="lazy"><span>Літня тераса</span></div>
+        <div class="atm-tile"><img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=600&q=80" alt="Деталі" loading="lazy"><span>Деталі інтер'єру</span></div>
+        <div class="atm-tile"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Вечірня атмосфера" loading="lazy"><span>Вечірня атмосфера</span></div>
+        <div class="atm-tile atm-tile--tall"><img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?w=800&q=80" alt="За столом" loading="lazy"><span>Спілкування за столом</span></div>
+        <div class="atm-tile"><img src="https://images.unsplash.com/photo-1592861956120-e524fc739696?w=600&q=80" alt="Десерти" loading="lazy"><span>Авторські десерти</span></div>
+    </div>
+</section>
+
+<!-- ===== FULL MENU ===== -->
+<section class="section" id="menu">
+    <div class="section__header" data-reveal>
+        <span class="section__tag">Меню</span>
+        <h2 class="section__title">Наше меню</h2>
+        <p class="section__sub">Сезонна італійська кухня</p>
+    </div>
+    <div class="menu" data-reveal>
+        <div class="menu__cat">
+            <h3 class="menu__cat-title">Antipasti</h3>
+            <div class="menu__item"><span class="menu__name">Bruschetta al Pomodoro</span><span class="menu__dots"></span><span class="menu__price">180 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Carpaccio di Manzo</span><span class="menu__dots"></span><span class="menu__price">340 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Burrata con Prosciutto</span><span class="menu__dots"></span><span class="menu__price">420 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Antipasto Misto</span><span class="menu__dots"></span><span class="menu__price">490 ₴</span></div>
         </div>
-        <div class="atm__item">
-            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Open kitchen" loading="lazy">
-            <div class="atm__overlay"><span>Відкрита кухня</span></div>
+        <div class="menu__cat">
+            <h3 class="menu__cat-title">Pasta</h3>
+            <div class="menu__item"><span class="menu__name">Spaghetti Carbonara</span><span class="menu__dots"></span><span class="menu__price">320 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Tagliatelle al Tartufo</span><span class="menu__dots"></span><span class="menu__price">480 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Risotto ai Funghi</span><span class="menu__dots"></span><span class="menu__price">390 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Lasagna Bolognese</span><span class="menu__dots"></span><span class="menu__price">360 ₴</span></div>
         </div>
-        <div class="atm__item">
-            <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=600&q=80" alt="Candlelight" loading="lazy">
-            <div class="atm__overlay"><span>Вечірнє світло</span></div>
+        <div class="menu__cat">
+            <h3 class="menu__cat-title">Pizza</h3>
+            <div class="menu__item"><span class="menu__name">Margherita</span><span class="menu__dots"></span><span class="menu__price">280 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Quattro Formaggi</span><span class="menu__dots"></span><span class="menu__price">360 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Prosciutto e Rucola</span><span class="menu__dots"></span><span class="menu__price">390 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Diavola</span><span class="menu__dots"></span><span class="menu__price">340 ₴</span></div>
         </div>
-        <div class="atm__item">
-            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80" alt="Wine cellar" loading="lazy">
-            <div class="atm__overlay"><span>Винний погріб · 200+ позицій</span></div>
+        <div class="menu__cat">
+            <h3 class="menu__cat-title">Secondi</h3>
+            <div class="menu__item"><span class="menu__name">Ossobuco alla Milanese</span><span class="menu__dots"></span><span class="menu__price">590 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Branzino al Forno</span><span class="menu__dots"></span><span class="menu__price">540 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Bistecca alla Fiorentina</span><span class="menu__dots"></span><span class="menu__price">890 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Pollo al Limone</span><span class="menu__dots"></span><span class="menu__price">380 ₴</span></div>
         </div>
-        <div class="atm__item">
-            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Private dining" loading="lazy">
-            <div class="atm__overlay"><span>Приватна кімната</span></div>
+        <div class="menu__cat">
+            <h3 class="menu__cat-title">Dessert</h3>
+            <div class="menu__item"><span class="menu__name">Tiramisu Classico</span><span class="menu__dots"></span><span class="menu__price">180 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Panna Cotta</span><span class="menu__dots"></span><span class="menu__price">160 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Cannoli Siciliani</span><span class="menu__dots"></span><span class="menu__price">190 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Gelato (3 кульки)</span><span class="menu__dots"></span><span class="menu__price">140 ₴</span></div>
+        </div>
+        <div class="menu__cat">
+            <h3 class="menu__cat-title">Wine</h3>
+            <div class="menu__item"><span class="menu__name">Prosecco (келих)</span><span class="menu__dots"></span><span class="menu__price">160 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Chianti Classico (келих)</span><span class="menu__dots"></span><span class="menu__price">220 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Barolo (пляшка)</span><span class="menu__dots"></span><span class="menu__price">2 400 ₴</span></div>
+            <div class="menu__item"><span class="menu__name">Gavi di Gavi (пляшка)</span><span class="menu__dots"></span><span class="menu__price">1 200 ₴</span></div>
         </div>
     </div>
 </section>
@@ -243,6 +288,73 @@
             <span class="stat__value" data-count="120">0</span><span class="stat__suffix">+</span>
             <span class="stat__label">авторських страв</span>
         </div>
+    </div>
+</section>
+
+<!-- ===== EVENTS ===== -->
+<section class="section" id="events">
+    <div class="section__header" data-reveal>
+        <span class="section__tag">Події</span>
+        <h2 class="section__title">Особливі вечори</h2>
+    </div>
+    <div class="events" data-reveal>
+        <article class="event">
+            <div class="event__img"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80" alt="Дегустація" loading="lazy"></div>
+            <div class="event__body">
+                <span class="event__tag">Щочетверга</span>
+                <h3>Винні дегустації</h3>
+                <p>5 вин від сомельє з парними закусками. Занурення у світ італійського виноробства.</p>
+                <span class="event__price">від 850 ₴ / особа</span>
+            </div>
+        </article>
+        <article class="event">
+            <div class="event__img"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Винний вечір" loading="lazy"></div>
+            <div class="event__body">
+                <span class="event__tag">Раз на місяць</span>
+                <h3>Wine Dinner з шефом</h3>
+                <p>Сет із 6 страв, кожна в парі з вином. Шеф особисто представляє кожну подачу.</p>
+                <span class="event__price">від 1 900 ₴ / особа</span>
+            </div>
+        </article>
+        <article class="event">
+            <div class="event__img"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Приватні події" loading="lazy"></div>
+            <div class="event__body">
+                <span class="event__tag">За запитом</span>
+                <h3>Приватні події</h3>
+                <p>Дні народження, корпоративи, романтичні вечори. Приватна кімната до 12 осіб з окремим меню.</p>
+                <span class="event__price">індивідуально</span>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="section section--dark" id="reviews">
+    <div class="section__header" data-reveal>
+        <span class="section__tag section__tag--gold">Відгуки</span>
+        <h2 class="section__title">Що кажуть гості</h2>
+    </div>
+    <div class="o-reviews" data-reveal>
+        <div class="o-review"><div class="o-review__stars">★★★★★</div><p>"Найкраща паста в Києві. Карбонара — саме така, як в Італії. Атмосфера неймовірна, обов'язково повернемось."</p><cite>Олена М.</cite></div>
+        <div class="o-review"><div class="o-review__stars">★★★★★</div><p>"Відзначали річницю в приватній кімнаті. Сервіс на найвищому рівні, сомельє підібрав ідеальне вино. Дякуємо!"</p><cite>Андрій та Марія К.</cite></div>
+        <div class="o-review"><div class="o-review__stars">★★★★★</div><p>"Ossobuco просто тане в роті. Ходимо сюди щомісяця на wine dinner — завжди новий досвід."</p><cite>Дмитро Л.</cite></div>
+        <div class="o-review"><div class="o-review__stars">★★★★★</div><p>"Привели клієнтів на ділову вечерю — всі були в захваті. Тепер це наше улюблене місце для зустрічей."</p><cite>Ірина В.</cite></div>
+        <div class="o-review"><div class="o-review__stars">★★★★★</div><p>"Тірамісу — це щось неймовірне. І тераса влітку просто чудова. Рекомендую бронювати заздалегідь."</p><cite>Сергій П.</cite></div>
+        <div class="o-review"><div class="o-review__stars">★★★★★</div><p>"Були на винній дегустації — 5 вин, кожне зі своєю історією. Сомельє розповідає так, що хочеться слухати вічно."</p><cite>Наталія Б.</cite></div>
+    </div>
+</section>
+
+<!-- ===== OPENING HOURS ===== -->
+<section class="section" id="hours">
+    <div class="section__header" data-reveal>
+        <span class="section__tag">Графік</span>
+        <h2 class="section__title">Години роботи</h2>
+    </div>
+    <div class="o-hours" data-reveal>
+        <div class="o-hours__row"><span>Вівторок – Четвер</span><strong>18:00 – 23:00</strong></div>
+        <div class="o-hours__row"><span>П'ятниця – Субота</span><strong>18:00 – 00:00</strong></div>
+        <div class="o-hours__row"><span>Неділя</span><strong>13:00 – 22:00</strong></div>
+        <div class="o-hours__row"><span>Понеділок</span><strong>Вихідний</strong></div>
     </div>
 </section>
 
@@ -309,6 +421,10 @@
                     </select>
                     <label for="rf-occasion">Привід (необов'язково)</label>
                 </div>
+            </div>
+            <div class="form-group">
+                <textarea name="notes" placeholder=" " rows="2" id="rf-notes"></textarea>
+                <label for="rf-notes">Особливі побажання (алергії, дитячий стілець, тощо)</label>
             </div>
             <button type="submit" class="btn btn--accent btn--full" id="rf-btn">
                 <span class="btn__text">Забронювати столик</span>
